@@ -9,5 +9,5 @@ package "Backend" {
 }
 B --> A : HTTPS
 A --> PG : SQL
-A --> W : queue
+A --> W : Queue
 @enduml
