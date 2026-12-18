@@ -1,0 +1,13 @@
+@startuml
+package "Frontend" {
+  [Browser] as B
+}
+package "Backend" {
+  [API] as A
+  [Worker] as W
+  database "Postgres" as PG
+}
+B --> A : HTTPS
+A --> PG : SQL
+A --> W : queue
+@enduml
